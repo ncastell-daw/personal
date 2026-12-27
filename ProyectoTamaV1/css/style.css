@@ -48,7 +48,6 @@ h1 {
     width: 95%;
     margin: 10px auto;
     gap: 20px;
-    display: flex;
     align-items: center;
     justify-content: center;
     background-color: #5ebdf0;
@@ -68,7 +67,6 @@ h1 {
     width: 95%;
     margin: 10px auto;
     gap: 20px;
-    display: flex;
     align-items: center;
     justify-content: center;
     background-color: #da5ef0;
@@ -124,7 +122,6 @@ h2 img {
     max-width: 80%;
     white-space: normal;
     overflow-wrap: break-word;
-    white-space: normal;
     opacity: 0;
     transition: opacity 0.3s ease-in-out;
     visibility: hidden;
