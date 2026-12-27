@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e1f2f4;
+    margin: 50px;
+    padding: 10px;
+    background-image: url('../img/background.jpg');
+    background-repeat: repeat;
+}
+
+h1 {
+    text-align: center;
+    font-size: 50px;
+    width: 100%;
+    background-color: #f0df82;
+    opacity: 0.9;
+}
+
+.land {
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #db870b;
+}
+
+.land h2 {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: clamp(20px, 4.5vw, 30px);
+    padding: 10px;
+    width: 95%;
+    margin: 10px auto;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0b35e;
+}
+
+.water {
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #0b3cdb;
+}
+
+.water h2 {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: clamp(20px, 4.5vw, 30px);
+    padding: 10px;
+    width: 95%;
+    margin: 10px auto;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #5ebdf0;
+}
+
+.sky {
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #9d0bdb;
+}
+
+.sky h2 {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: clamp(20px, 4.5vw, 30px);
+    padding: 10px;
+    width: 95%;
+    margin: 10px auto;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #da5ef0;
+}
+
+h2 img {
+    width: 50px;
+    height: 50px;
+}
+
+.tama-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style-type: none;
+    padding: 0;
+}
+
+.tama-list li label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+
+    width: 150px;
+    height: 150px;
+    padding: 10px;
+    border: 2px solid #ccc;
+    background-color: #e7a2a2;
+
+    position: relative;
+}
+
+.tama-list li label:has(input:checked) {
+    border-color: #ccc;
+    background-color: #77df6c;
+}
+
+.tip {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: clamp(12px, 3vw, 14px);
+    width: max-content;
+    max-width: 80%;
+    white-space: normal;
+    overflow-wrap: break-word;
+    white-space: normal;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    visibility: hidden;
+}
+
+.tama-list li label:hover .tip {
+    opacity: 1;
+    visibility: visible;
+}
+
